@@ -2,9 +2,9 @@
 
 **When do your customers come back?** Dynamx Timing Review is a free tool that reads a Shopify orders export in your browser and shows how long customers take to order again. It turns that into flow delays, Klaviyo segment rules and a first test.
 
-**[Open the example](https://infodynamx-art.github.io/dynamx-timing-review/#example)** &nbsp; · &nbsp; [Use your own orders export](https://infodynamx-art.github.io/dynamx-timing-review/) &nbsp; · &nbsp; [How the product works](#how-the-product-works)
+**[Watch the 43-second demo](https://infodynamx-art.github.io/dynamx-timing-review/media/demo.mp4)** &nbsp; · &nbsp; [Open the example](https://infodynamx-art.github.io/dynamx-timing-review/#example) &nbsp; · &nbsp; [Use your own orders export](https://infodynamx-art.github.io/dynamx-timing-review/) &nbsp; · &nbsp; [How the product works](#how-the-product-works)
 
-The example uses a fictional store. Your own file is read on your device and is never uploaded.
+The demo and the example use a fictional store. Your own file is read on your device and is never uploaded.
 
 ## When would you send it?
 
