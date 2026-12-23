@@ -1,0 +1,13 @@
+{
+  "name": "dynamx-timing-review",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A free, private flow timing review: see when customers come back, then set your Klaviyo flow delays to match.",
+  "license": "SEE LICENSE IN LICENSE",
+  "scripts": {
+    "test": "node --test tests/engine.test.js tests/browser.test.js",
+    "test:engine": "node --test tests/engine.test.js",
+    "refresh-example": "node tools/refresh-example.js",
+    "start": "python3 -m http.server 8080"
+  }
+}

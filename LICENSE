@@ -1,0 +1,37 @@
+Dynamx Timing Review
+Copyright (c) 2026 Stephen O'Prey (Dynamx). All rights reserved.
+
+This project is not open source. Its source code is public so that anyone can
+see how the tool works and check what it does with their data. Publishing it
+does not grant an open-source license.
+
+You may, free of charge:
+
+  1. Use the tool as published by Dynamx, including for your own business.
+  2. Read the source code.
+  3. Download a copy and run it, unmodified, on your own device, to review it
+     or to use it on your own data.
+
+You may not, without written permission from the copyright holder:
+
+  1. Copy, modify, merge, publish, distribute, sublicense or sell the
+     software, or any part of it, except as allowed above.
+  2. Host it, or anything built from it, as your own tool or service.
+  3. Remove or change this notice, or the copyright notices in the files.
+  4. Use the Dynamx name or logo.
+
+Viewing and forking this repository on GitHub, as GitHub's Terms of Service
+provide for public repositories, does not grant any right beyond those listed
+above.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
+IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+CONNECTION WITH THE SOFTWARE OR THE USE OF IT.
+
+The tool describes past orders. Nothing it shows is financial, legal or
+business advice.
+
+To ask for permission to reuse any part of this project: https://dynamx.mx/

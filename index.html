@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<!-- Dynamx Timing Review. Copyright (c) 2026 Stephen O'Prey (Dynamx). All rights reserved. Not open source: see the LICENSE file. -->
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dynamx Timing Review</title>
+<meta name="description" content="A free, private flow timing review. Choose your orders export and see when customers come back, then set your Klaviyo flow delays to match. Your file never leaves your browser.">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#ffffff">
+<!-- A second line of defence for the privacy promise. The page's code never
+     sends anything. If it ever tried, this policy has the browser refuse:
+     no fetch, no beacons, no sockets, no remote images, no form posts.
+     The only way out of this page is a link you click, and the links here
+     are fixed addresses that carry nothing from your file. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; worker-src 'self'; child-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23102d3a'/%3E%3Cpath d='M9.6 22.4a9 9 0 1 1 12.8 0' fill='none' stroke='%2389eaff' stroke-width='3.4' stroke-linecap='round'/%3E%3Ccircle cx='16' cy='16' r='2.3' fill='%2389eaff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-screen="home">
+
+<svg width="0" height="0" class="sr" aria-hidden="true" focusable="false">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-back" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></symbol>
+  <symbol id="i-store" viewBox="0 0 24 24"><path d="M4 9l1.6-4.5h12.8L20 9M5 9v10.5h14V9M4 9h16M9.5 19.5v-5h5v5"/></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8zM14 3v5h5M9 13h6M9 17h4"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l1.7 5.2a3 3 0 0 0 2.1 2.1L21 12l-5.2 1.7a3 3 0 0 0-2.1 2.1L12 21l-1.7-5.2a3 3 0 0 0-2.1-2.1L3 12l5.2-1.7a3 3 0 0 0 2.1-2.1z"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></symbol>
+  <symbol id="i-print" viewBox="0 0 24 24"><path d="M7 8V4h10v4M7 17H5a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2M7 14h10v6H7z"/></symbol>
+  <symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 21V4M5 4.5h12l-2.2 4 2.2 4H5"/></symbol>
+  <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 4v16M7 20h10M5 7h14M5.5 7L3 13.5a2.9 2.9 0 0 0 5 0zM18.5 7L16 13.5a2.9 2.9 0 0 0 5 0z"/></symbol>
+  <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.3a2.5 2.5 0 1 1 3.6 2.3c-.8.4-1.2 1-1.2 1.9M12 17h.01"/></symbol>
+</svg>
+
+<header id="bar">
+  <nav aria-label="Dynamx Timing Review">
+    <a class="brand" href="https://dynamx.mx/" aria-label="Dynamx home"><img width="320" height="122" alt="Dynamx" src="data:image/webp;base64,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"></a>
+    <div class="navlinks">
+      <button class="text" type="button" data-open="help"><svg class="ic" aria-hidden="true"><use href="#i-help"/></svg><span>How it works</span></button>
+      <button class="text" type="button" data-open="privacy"><svg class="ic" aria-hidden="true"><use href="#i-lock"/></svg><span>Privacy</span></button>
+    </div>
+  </nav>
+</header>
+
+<main id="app">
+
+  <!-- ============================ HOME ============================ -->
+  <section id="home">
+    <div class="hero">
+      <div class="pitch">
+        <div class="eyebrow">Free flow timing review</div>
+        <h1 id="home-title" tabindex="-1">When do customers <em>come back?</em></h1>
+        <p class="lead">Choose your orders export. See how long customers take to reorder, then set your flow delays to match.</p>
+        <div class="actions">
+          <button class="cta" type="button" id="choose">Choose your orders file <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          <button class="ghost" type="button" id="try-example">Explore the example</button>
+          <input class="sr" type="file" id="file" accept=".csv,.tsv,.txt,text/csv,text/plain" tabindex="-1" aria-label="Orders file">
+        </div>
+        <p class="sub"><svg class="ic" aria-hidden="true"><use href="#i-lock"/></svg>Runs in your browser · Your file is never uploaded</p>
+        <p class="drop-hint">You can also drop a CSV anywhere on this page.</p>
+      </div>
+
+      <article class="card" aria-label="Example review">
+        <div class="cardtop">
+          <strong><svg class="ic" aria-hidden="true"><use href="#i-store"/></svg>Example Botanicals</strong>
+          <span class="pill">Fictional store</span>
+        </div>
+        <div class="tabs" role="group" aria-label="Choose clock" id="home-tabs">
+          <button type="button" aria-pressed="true" data-clock="first">After a first order</button>
+          <button type="button" aria-pressed="false" data-clock="repeat">After a repeat order</button>
+        </div>
+        <div id="home-dial"></div>
+        <p class="chartnote" id="home-note">Each bar is a week of second orders. The gaps in the ring are the three marker days.</p>
+      </article>
+    </div>
+
+    <div class="steps" aria-label="How it works">
+      <div><b>01</b><div><strong>Export your orders</strong><small>In Shopify, open Orders and choose Export. All orders, as CSV.</small></div></div>
+      <div><b>02</b><div><strong>Read your clock</strong><small>See when second orders arrive and which products bring customers back.</small></div></div>
+      <div><b>03</b><div><strong>Set your delays</strong><small>Copy the flow delays and the Klaviyo segment rules, then run the first test.</small></div></div>
+    </div>
+
+    <div class="why">
+      <div>
+        <h3><svg class="ic" aria-hidden="true"><use href="#i-lock"/></svg>Your file stays with you</h3>
+        <p>The page reads your CSV on your own device. There is no upload step and nothing at the other end to receive it. Turn off your connection first if you want proof.</p>
+      </div>
+      <div>
+        <h3><svg class="ic" aria-hidden="true"><use href="#i-scale"/></svg>Recent customers count fairly</h3>
+        <p>Someone who bought last week has not had time to reorder. The review allows for that, so new customers do not drag your numbers down.</p>
+      </div>
+      <div>
+        <h3><svg class="ic" aria-hidden="true"><use href="#i-flag"/></svg>It ends in a test</h3>
+        <p>You leave with delays to try, the rules to build each segment in Klaviyo, and how many customers the test needs.</p>
+      </div>
+    </div>
+    <noscript><p class="thin"><strong>This page needs JavaScript.</strong>It reads your orders file in the browser, so nothing can run without it.</p></noscript>
+  </section>
+
+  <!-- =========================== WORKING ========================== -->
+  <section id="working" hidden>
+    <div class="single" role="status" aria-live="polite">
+      <div class="eyebrow dot" id="work-eyebrow">Reading on your device</div>
+      <h1 id="work-title" tabindex="-1">Reading your orders</h1>
+      <div class="meter busy" id="work-meter"><i></i></div>
+      <p id="work-detail">Nothing is uploaded.</p>
+      <div class="error" id="work-error" hidden>
+        <strong id="work-error-title"></strong>
+        <p id="work-error-text"></p>
+      </div>
+      <p><button class="quiet" type="button" id="work-back" hidden><svg class="ic" aria-hidden="true"><use href="#i-back"/></svg>Choose another file</button></p>
+    </div>
+  </section>
+
+  <!-- =========================== REPORT =========================== -->
+  <section id="report" hidden></section>
+
+</main>
+
+<footer class="foot">
+  <button type="button" data-open="help">How it works</button>
+  <button type="button" data-open="privacy">Privacy</button>
+  <a href="https://audit.dynamx.mx/?source=other" rel="noopener">Free Klaviyo audit</a>
+  <span>A <a href="https://dynamx.mx/" rel="noopener">Dynamx</a> project by Stephen O’Prey</span>
+</footer>
+
+<!-- ============================ DIALOGS =========================== -->
+<dialog id="privacy" aria-labelledby="privacy-title">
+  <h2 id="privacy-title">Your orders stay on your device</h2>
+  <ul>
+    <li>There is no upload step and nothing at the other end to receive a file. Your CSV is read by code running in this browser tab.</li>
+    <li>After it loads, the page makes no network requests. To check, turn off your connection and then choose your file. It still works.</li>
+    <li>Nothing is saved. Close the tab and the review is gone.</li>
+    <li>The customers-by-zone download is made on your device and contains email addresses. Treat it like any customer list.</li>
+    <li>The example store is fictional. Its orders are invented by the page itself.</li>
+  </ul>
+  <p>Questions: <a href="https://dynamx.mx/" rel="noopener">dynamx.mx</a></p>
+  <div class="row2"><button class="solid" type="button" data-close>Close</button></div>
+</dialog>
+
+<dialog id="help" aria-labelledby="help-title">
+  <h2 id="help-title">How the timing review works</h2>
+  <h3>01 · Export your orders</h3>
+  <p>In your Shopify admin, open Orders and choose Export. Pick all orders, or at least the last 12 months, and export as CSV. Shopify emails the file when there are more than 50 orders.</p>
+  <p>Other platforms work too. The file needs a row for each order or line item, with an order date and a customer email or ID.</p>
+  <h3>02 · Choose the file</h3>
+  <p>Pick the CSV or drop it on the page. Large files are fine. If the page cannot tell which column is which, it asks you.</p>
+  <h3>03 · Read the review</h3>
+  <p>The curve shows the share of customers who have placed a second order by each day. Three marker days sit on it: when to nudge, when to start winback, and when a customer has lapsed. You can move them.</p>
+  <h3>04 · What the numbers mean</h3>
+  <ul>
+    <li><b>Reorder within a year</b> is an estimate. Customers who joined recently are counted only for the days we could watch them.</li>
+    <li><b>Still expected back</b> is the share of customers at that point who went on to reorder in the past. It includes the effect of whatever emails you were already sending.</li>
+    <li><b>Renewals</b> charged by a subscription app are set aside, because they arrive on a schedule.</li>
+  </ul>
+  <h3>05 · What it cannot tell you</h3>
+  <p>Order history shows when customers came back. It cannot show what an email would have changed. The test at the end of the review is how you find that out.</p>
+  <div class="row2"><button class="solid" type="button" data-close>Close</button></div>
+</dialog>
+
+<dialog id="columns" aria-labelledby="columns-title">
+  <h2 id="columns-title">Check your columns</h2>
+  <p id="columns-intro">This is not a Shopify export, so tell the review which column is which.</p>
+  <form id="columns-form">
+    <div class="maprow"><label for="map-date">Order date</label><select id="map-date" required></select></div>
+    <div class="maprow"><label for="map-customer">Customer email or ID</label><select id="map-customer" required></select></div>
+    <div class="maprow"><label for="map-orderId">Order number</label><select id="map-orderId"></select></div>
+    <div class="maprow"><label for="map-total">Order total</label><select id="map-total"></select></div>
+    <div class="maprow"><label for="map-product">Product name</label><select id="map-product"></select></div>
+    <div class="maprow"><label for="map-status">Order status</label><select id="map-status"></select></div>
+    <div class="maprow" id="map-dayfirst-row"><label for="map-dayfirst">Dates are written</label>
+      <select id="map-dayfirst"><option value="auto">Work it out</option><option value="false">Month first (3/14/2026)</option><option value="true">Day first (14/3/2026)</option></select></div>
+    <p class="fine" id="columns-sample"></p>
+    <div class="row2">
+      <button class="quiet" type="button" data-close>Cancel</button>
+      <button class="solid" type="submit">Read this file</button>
+    </div>
+  </form>
+</dialog>
+
+<script type="application/json" id="example-dial">{"percentiles":[50,80,95],"first":{"horizon":365,"nudge":42,"winback":105,"lapsed":260,"ever":0.321,"weeks":[0.0452,0.0443,0.0986,0.1112,0.1052,0.0867,0.0674,0.0513,0.0436,0.0386,0.0287,0.0254,0.0203,0.0157,0.0174,0.0156,0.0111,0.0105,0.01,0.0085,0.009,0.0068,0.0065,0.006,0.0057,0.0048,0.0063,0.0048,0.005,0.0051,0.0046,0.005,0.0059,0.0051,0.005,0.0032,0.005,0.0036,0.0047,0.0036,0.0031,0.0025,0.0029,0.0027,0.002,0.0035,0.0025,0.0035,0.004,0.0035,0.0045,0.0038,0.0008]},"repeat":{"horizon":365,"nudge":40,"winback":108,"lapsed":289,"ever":0.6346,"weeks":[0.0007,0.0341,0.1174,0.1425,0.1256,0.0974,0.0688,0.05,0.0373,0.0331,0.0258,0.0197,0.0172,0.0137,0.0122,0.011,0.01,0.0077,0.0061,0.0089,0.0062,0.0065,0.0063,0.0067,0.0063,0.0057,0.0046,0.0048,0.0057,0.0057,0.0052,0.0055,0.0045,0.0037,0.0043,0.0045,0.0045,0.0028,0.0053,0.0048,0.0051,0.0048,0.0046,0.0031,0.0056,0.0037,0.0042,0.0042,0.0068,0.0056,0.0045,0.0041,0.0009]}}</script>
+<script src="js/engine.js"></script>
+<script src="js/sample.js"></script>
+<script src="js/backend.js"></script>
+<script src="js/charts.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
